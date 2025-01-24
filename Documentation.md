@@ -50,6 +50,8 @@
 <hr>
 <h2><strong>Supported Commands</strong></h2>
 
+<p>As of version 0.0.2 the supported commands are the following:</p>
+
 Command | Element | Description
 -- | -- | --
 H | Hydrogen | Appends the integer value at the pointer to the string memory as a character.
