@@ -83,11 +83,13 @@ Ne Fl Ne
 Ne Hs Ne 
 Ne Fm Ne 
 Ne As Ne 
+Ne F H Ne
 C
 </code></pre>
 <h3><strong>Explanation</strong>:</h3>
 <ol>
-<li>Each <code>Ne [Element] Ne</code> appends the atomic number of the enclosed value to the string memory as a character.</li>
+<li>Each <code>Ne [Element] Ne</code> appends the atomic number of the enclosed elements to the string memory as a character.
+In the second from last line, if <code>Ne Ne Ne</code> was written instead of <code>Ne F H Ne</code> it would cause an error, as the code would interpret it as if nothing is in between the two <code>He</code>'s and a third one that is never closed.</li>
 <li><code>C</code> outputs the collected string, which is <code>"Hello, World!"</code>.</li>
 </ol>
 <hr>
