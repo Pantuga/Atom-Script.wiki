@@ -1,6 +1,6 @@
 <html><body>
 <!--StartFragment--><html><head></head><body><h1><strong>Atomic Script</strong></h1>
-<p>ATS is an esoteric programming language where instructions are written using element symbols from the periodic table. This unique language maps atomic symbols to operations, allowing for creative use of the periodic table in programming.</p>
+<p>Atom Script is an esoteric programming language where instructions are written using element symbols from the periodic table. This unique language maps atomic symbols to operations, allowing for creative use of the periodic table in programming.</p>
 <hr>
 <h2><strong>How It Works</strong></h2>
 <ol>
