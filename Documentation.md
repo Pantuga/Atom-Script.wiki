@@ -60,6 +60,7 @@ Li | Lithium | Moves the memory pointer one position to the right.
 Be | Beryllium | Moves the memory pointer one position to the left.
 C | Carbon | Outputs the string memory at the pointer.
 O | Oxygen | Takes input and stores it in string memory.
+Ne | Neon | Appends the integer enclosed value to the string memory as a character.
 Na | Sodium | Sets the memory pointer to the enclosed value.
 Mg | Magnesium | Resets the memory pointer to position 0.
 K | Potassium | Increments the memory pointer by the enclosed value.
@@ -69,24 +70,24 @@ Ca | Calcium | Decrements the memory pointer by the enclosed value.
 <hr>
 <h2><strong>Example Program</strong></h2>
 <h3><strong>"Hello, World!"</strong></h3>
-<pre><code class="language-plaintext">He Hf He H
-He Md He H
-He Hs He H
-He Hs He H
-He Rg He H
-He Ru He H
-He Ge He H
-He Fr He H
-He Rg He H
-He Fl He H
-He Hs He H
-He Fm He H
-He As He H
+<pre><code class="language-plaintext">Ne Hf Ne
+Ne Md Ne 
+Ne Hs Ne 
+Ne Hs Ne 
+Ne Rg Ne 
+Ne Ru Ne 
+Ne Ge Ne 
+Ne Fr Ne 
+Ne Rg Ne 
+Ne Fl Ne 
+Ne Hs Ne 
+Ne Fm Ne 
+Ne As Ne 
 C
 </code></pre>
 <h3><strong>Explanation</strong>:</h3>
 <ol>
-<li>Each <code>He [Element] He H</code> defines a character by setting the integer memory to the atomic number of the enclosed element.</li>
+<li>Each <code>Ne [Element] Ne</code> appends the atomic number of the enclosed value to the string memory as a character.</li>
 <li><code>C</code> outputs the collected string, which is <code>"Hello, World!"</code>.</li>
 </ol>
 <hr>
