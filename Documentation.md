@@ -1,3 +1,5 @@
+***Warning:** This wiki is outdated, and some of the explanations given here do not apply to the latest version*
+
 <html><body>
 <h2><strong>How Atom Script Works</strong></h2>
 <ol>
@@ -87,7 +89,7 @@ C
 <ol>
 <li>Each <code>Ne [Element] Ne</code> appends the atomic number of the enclosed elements to the string memory as a character.
 
-Note: In the second from last line, if <code>Ne Ne Ne</code> was written instead of <code>Ne F H Ne</code> it would cause an error, as the code would interpret it as if nothing is in between the first two <code>He</code>'s and the third one is never closed.</li>
+Note: In the second from last line, if <code>Ne Ne Ne</code> was written instead of <code>Ne F H Ne</code> it would cause an error, as the code would interpret it as if nothing is in between the first two <code>Ne</code>'s and the third one is never closed.</li>
 <li><code>C</code> outputs the collected string, which is <code>"Hello, World!"</code>.</li>
 </ol>
 <hr>
