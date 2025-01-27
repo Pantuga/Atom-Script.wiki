@@ -6,7 +6,8 @@ Atom Script is an esoteric programming language where instructions are written u
 
 ## Version
 
-0.0.2a - First Tests
+Latest version: 0.1.0 - More or less fleshed out
+Version of the documentation: 0.0.2 - First Tests
 
 ## How it works
 
